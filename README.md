@@ -19,16 +19,16 @@
 ---
 
 <p align="center">
-    <a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-        <img src="https://github-readme-stats.vercel.app/api?username=NellowTCS&show_icons=true&bg_color=35,00055e,00505e&title_color=ffffff&icon_color=ffffff&text_color=ffffff#gh-dark-mode-only" alt="NellowTCS's GitHub stats-Dark" />
+    <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
+        <img src="https://github-stats-extended.vercel.app/api?username=NellowTCS&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=city_lights#gh-dark-mode-only" />
     </a>
-    <a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NellowTCS&layout=compact&langs_count=8&bg_color=35,00055e,00505e&title_color=ffffff&icon_color=ffffff&text_color=ffffff#gh-dark-mode-only" alt="NellowTCS's GitHub Languages-Dark" />
+    <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs?username=NellowTCS&langs_count=9&theme=city_lights#gh-dark-mode-only" alt="NellowTCS's GitHub Languages-Dark" />
     </a>
-    <a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-        <img src="https://github-readme-stats.vercel.app/api?username=NellowTCS&show_icons=true&bg_color=35,2196F3,21CBF3&title_color=ffffff&icon_color=ffffff#gh-light-mode-only" alt="NellowTCS's GitHub stats-Light" />
-        <a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NellowTCS&layout=compact&langs_count=8&bg_color=35,2196F3,21CBF3&title_color=ffffff&icon_color=ffffff#gh-light-mode-only" alt="NellowTCS's GitHub Languages-Light" />
+    <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
+        <img src="https://github-stats-extended.vercel.app/api?username=NellowTCS&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=shadow_blue#gh-light-mode-only" alt="NellowTCS's GitHub stats-Light" />
+        <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
+            <img src="https://github-stats-extended.vercel.app/api/top-langs?username=NellowTCS&langs_count=9&theme=shadow_blue#gh-light-mode-only" alt="NellowTCS's GitHub Languages-Light" />
         </a>
 </p>
 
