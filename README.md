@@ -203,7 +203,7 @@
     <a href="https://gitlab.com/NellowTCS">
         <img src="https://img.shields.io/badge/GitLab-NellowTCS-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
     </a>
-    <a href="https://codeberg.com/NellowTCS">
+    <a href="https://codeberg.org/NellowTCS">
         <img src="https://img.shields.io/badge/Codeberg-NellowTCS-2185d0?style=for-the-badge&logo=codeberg&logoColor=white" alt="GitLab" />
     </a>
 </p>
