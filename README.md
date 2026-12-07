@@ -19,17 +19,18 @@
 ---
 
 <p align="center">
-    <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
-        <img src="https://github-stats-extended.vercel.app/api?username=NellowTCS&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=city_lights#gh-dark-mode-only" />
-    </a>
-    <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs?username=NellowTCS&langs_count=9&theme=city_lights#gh-dark-mode-only" alt="NellowTCS's GitHub Languages-Dark" />
-    </a>
-    <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
-        <img src="https://github-stats-extended.vercel.app/api?username=NellowTCS&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=shadow_blue#gh-light-mode-only" alt="NellowTCS's GitHub stats-Light" />
-        <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
-            <img src="https://github-stats-extended.vercel.app/api/top-langs?username=NellowTCS&langs_count=9&theme=shadow_blue#gh-light-mode-only" alt="NellowTCS's GitHub Languages-Light" />
-        </a>
+  <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
+    <img src="./profile/stats-dark.svg#gh-dark-mode-only" alt="NellowTCS's GitHub stats-Dark" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
+    <img src="./profile/top-langs-dark.svg#gh-dark-mode-only" alt="NellowTCS's GitHub Languages-Dark" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
+    <img src="./profile/stats-light.svg#gh-light-mode-only" alt="NellowTCS's GitHub stats-Light" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
+    <img src="./profile/top-langs-light.svg#gh-light-mode-only" alt="NellowTCS's GitHub Languages-Light" />
+  </a>
 </p>
 
 ---
