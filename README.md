@@ -20,16 +20,16 @@
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
-    <img src="./profile/stats-dark.svg#gh-dark-mode-only" alt="NellowTCS's GitHub stats-Dark" />
+    <img src="./dist/stats-dark.svg#gh-dark-mode-only" alt="NellowTCS's GitHub stats-Dark" />
   </a>
   <a href="https://github.com/stats-organization/github-stats-extended#gh-dark-mode-only">
-    <img src="./profile/top-langs-dark.svg#gh-dark-mode-only" alt="NellowTCS's GitHub Languages-Dark" />
+    <img src="./dist/top-langs-dark.svg#gh-dark-mode-only" alt="NellowTCS's GitHub Languages-Dark" />
   </a>
   <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
-    <img src="./profile/stats-light.svg#gh-light-mode-only" alt="NellowTCS's GitHub stats-Light" />
+    <img src="./dist/stats-light.svg#gh-light-mode-only" alt="NellowTCS's GitHub stats-Light" />
   </a>
   <a href="https://github.com/stats-organization/github-stats-extended#gh-light-mode-only">
-    <img src="./profile/top-langs-light.svg#gh-light-mode-only" alt="NellowTCS's GitHub Languages-Light" />
+    <img src="./dist/top-langs-light.svg#gh-light-mode-only" alt="NellowTCS's GitHub Languages-Light" />
   </a>
 </p>
 
