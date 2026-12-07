@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Generate stats (Dark)
-        uses: stats-organization/github-stats-extended-action@v1
+        uses: stats-organization/github-stats-extended-action@v2
         with:
           card: stats
           options: username=NellowTCS&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented,contributions,all_time_contribs&show_icons=true&include_all_commits=true&theme=city_lights
@@ -23,15 +23,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate top-langs (Dark)
-        uses: stats-organization/github-stats-extended-action@v1
+        uses: stats-organization/github-stats-extended-action@v2
         with:
           card: top-langs
-          options: username=NellowTCS&langs_count=9&theme=city_lights&exclude_repo=CYD-Home
+          options: username=NellowTCS&langs_count=9&theme=city_lights
           path: profile/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate stats (Light)
-        uses: stats-organization/github-stats-extended-action@v1
+        uses: stats-organization/github-stats-extended-action@v2
         with:
           card: stats
           options: username=NellowTCS&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented,contributions,all_time_contribs&show_icons=true&include_all_commits=true&theme=shadow_blue
@@ -39,10 +39,10 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate top-langs (Light)
-        uses: stats-organization/github-stats-extended-action@v1
+        uses: stats-organization/github-stats-extended-action@v2
         with:
           card: top-langs
-          options: username=NellowTCS&langs_count=9&theme=shadow_blue&exclude_repo=CYD-Home
+          options: username=NellowTCS&langs_count=9&theme=shadow_blue
           path: profile/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
