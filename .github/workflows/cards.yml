@@ -1,0 +1,55 @@
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate stats (Dark)
+        uses: stats-organization/github-stats-extended-action@v1
+        with:
+          card: stats
+          options: username=NellowTCS&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented,contributions,all_time_contribs&show_icons=true&include_all_commits=true&theme=city_lights
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top-langs (Dark)
+        uses: stats-organization/github-stats-extended-action@v1
+        with:
+          card: top-langs
+          options: username=NellowTCS&langs_count=9&theme=city_lights&exclude_repo=CYD-Home
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate stats (Light)
+        uses: stats-organization/github-stats-extended-action@v1
+        with:
+          card: stats
+          options: username=NellowTCS&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented,contributions,all_time_contribs&show_icons=true&include_all_commits=true&theme=shadow_blue
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top-langs (Light)
+        uses: stats-organization/github-stats-extended-action@v1
+        with:
+          card: top-langs
+          options: username=NellowTCS&langs_count=9&theme=shadow_blue&exclude_repo=CYD-Home
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add profile/*.svg
+          git commit -m "Update README cards" || exit 0
+          git push
