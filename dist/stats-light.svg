@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">NellowTCS&#39; GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 129, Total Contributions: 8513, Total Commits  : 5579, Total PRs: 221, Total PRs Merged: 162, Merged PRs Percentage: 73.30, Total PRs Reviewed: 22, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 88, Contributed to (last year): 96, Contributed to (all time): 117</desc>
+        <title id="titleId">NellowTCS&#39; GitHub Stats, Rank: A-</title>
+        <desc id="descId">Total Stars Earned: 130, Total Contributions: 8723, Total Commits  : 0, Total PRs: 222, Total PRs Merged: 165, Merged PRs Percentage: 74.32, Total PRs Reviewed: 22, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 88, Contributed to (last year): 96, Contributed to (all time): 117</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 32.07866469044809;
+        stroke-dashoffset: 72.9198733213759;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          A
+          A-
         </text>
       
         </g>
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >129</text>
+      >130</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="contributions"
-      >8.5k</text>
+      >8.7k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >5.6k</text>
+      >0</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >221</text>
+      >222</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >162</text>
+      >165</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >73.30 %</text>
+      >74.32 %</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
