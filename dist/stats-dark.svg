@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">NellowTCS&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 130, Total Contributions: 8731, Total Commits  : 6598, Total PRs: 222, Total PRs Merged: 165, Merged PRs Percentage: 74.32, Total PRs Reviewed: 22, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 88, Contributed to (last year): 96, Contributed to (all time): 117</desc>
+        <desc id="descId">Total Stars Earned: 131, Total Contributions: 8742, Total Commits  : 6604, Total PRs: 222, Total PRs Merged: 165, Merged PRs Percentage: 74.32, Total PRs Reviewed: 22, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 88, Contributed to (last year): 96, Contributed to (all time): 117</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 31.409000278284037;
+        stroke-dashoffset: 31.278636308548748;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >130</text>
+      >131</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
