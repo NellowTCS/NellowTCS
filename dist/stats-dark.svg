@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">NellowTCS&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 132, Total Contributions: 8756, Total Commits  : 6608, Total PRs: 222, Total PRs Merged: 165, Merged PRs Percentage: 74.32, Total PRs Reviewed: 22, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 88, Contributed to (last year): 96, Contributed to (all time): 117</desc>
+        <desc id="descId">Total Stars Earned: 132, Total Contributions: 8761, Total Commits  : 6612, Total PRs: 223, Total PRs Merged: 166, Merged PRs Percentage: 74.44, Total PRs Reviewed: 21, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 89, Contributed to (last year): 96, Contributed to (all time): 117</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 31.150287527354045;
+        stroke-dashoffset: 31.113482064730974;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >222</text>
+      >223</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >165</text>
+      >166</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >74.32 %</text>
+      >74.44 %</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
@@ -259,7 +259,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >22</text>
+      >21</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
@@ -349,7 +349,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues_commented"
-      >88</text></a>
+      >89</text></a>
     </g>
   </g><g transform="translate(0, 325)">
     <g class="stagger" style="animation-delay: 2400ms" transform="translate(25, 0)">
