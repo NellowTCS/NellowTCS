@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">NellowTCS&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 132, Total Contributions: 8830, Total Commits  : 6678, Total PRs: 225, Total PRs Merged: 169, Merged PRs Percentage: 75.11, Total PRs Reviewed: 20, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 89, Contributed to (last year): 97, Contributed to (all time): 118</desc>
+        <desc id="descId">Total Stars Earned: 132, Total Contributions: 8842, Total Commits  : 6685, Total PRs: 226, Total PRs Merged: 170, Merged PRs Percentage: 75.22, Total PRs Reviewed: 20, Total Issues: 97, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 215, PRs Reviewed: 31, Issues Commented: 89, Contributed to (last year): 97, Contributed to (all time): 118</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 31.077634843593685;
+        stroke-dashoffset: 31.037425721800435;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >225</text>
+      >226</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >169</text>
+      >170</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >75.11 %</text>
+      >75.22 %</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
