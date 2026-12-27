@@ -28,7 +28,7 @@ jobs:
             dist/github-snake.svg?color_snake=#0D47A1
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
           python-version: '3.x'
 
